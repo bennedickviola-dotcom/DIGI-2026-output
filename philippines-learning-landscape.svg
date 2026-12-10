@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-labelledby="title desc">
+  <title id="title">BrightPath learning in the Philippines</title>
+  <desc id="desc">A colorful illustration of a Filipino school, tropical hills, rice terraces, coconut palms, and students learning together.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#76b8dc"/><stop offset="1" stop-color="#cce7df"/></linearGradient>
+    <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#67a97c"/><stop offset="1" stop-color="#34775e"/></linearGradient>
+    <linearGradient id="field" x2="0" y2="1"><stop stop-color="#d5ad5a"/><stop offset="1" stop-color="#789a55"/></linearGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#sky)"/>
+  <circle cx="1135" cy="120" r="62" fill="#ffd16e"/>
+  <g fill="#fff9dc" opacity=".95"><path d="M110 120h122M171 58v124M127 76l88 88m0-88-88 88" stroke="#fff9dc" stroke-width="12"/><circle cx="171" cy="120" r="20" fill="#ffb64d"/><path d="M1030 80l18 18-18 18-18-18zm190 71 14 14-14 14-14-14z"/></g>
+  <path d="M0 285 205 130l187 157 196-164 196 184 154-141 215 149v245H0z" fill="#5b9b83"/>
+  <path d="m0 348 248-130 177 90 226-124 238 144 192-119 359 102v249H0z" fill="url(#hill)"/>
+  <path d="M0 392c174-92 308-45 445 9s282 23 407-27 258-35 588 45v141H0z" fill="url(#field)"/>
+  <g fill="none" stroke="#e5ce86" stroke-width="13" opacity=".9"><path d="M6 435c171-66 298-38 428 8s277 26 415-19 303-20 585 35"/><path d="M0 483c160-50 287-25 414 18s291 27 435-9 328-14 591 35"/><path d="M0 527c141-30 278-8 397 22s285 28 443 5 342-7 600 21"/></g>
+  <!-- Bahay kubo inspired school pavilion -->
+  <g transform="translate(780 184)">
+    <path d="M40 117 245 10l221 107-22 28-199-84-184 84z" fill="#8e654a"/>
+    <path d="m65 128 180-82 191 82v147H65z" fill="#f1d8a7"/>
+    <path d="M45 140h413v24H45z" fill="#bf8556"/>
+    <path d="M88 158h18v142H88zm335 0h18v142h-18z" fill="#986b49"/>
+    <path d="M194 183h106v117H194z" fill="#477991"/>
+    <path d="M247 183v117m-53-61h106" stroke="#f7e6c1" stroke-width="8"/>
+    <path d="M119 177h53v52h-53z" fill="#91c9d1"/><path d="M349 177h53v52h-53z" fill="#91c9d1"/>
+    <path d="M119 203h53m-27-26v52m204-26h53m-27-26v52" stroke="#fff2d6" stroke-width="5"/>
+    <path d="M188 300h120" stroke="#6f4d39" stroke-width="7"/>
+    <path d="M61 128h402" stroke="#f5d897" stroke-width="6"/>
+  </g>
+  <!-- Students reading together -->
+  <g transform="translate(1030 348)">
+    <path d="M-60 120q58-53 117 0v62h-117z" fill="#f1a75f"/><circle cx="-1" cy="83" r="28" fill="#a96e4d"/><path d="M-31 81q8-44 43-28l17 24z" fill="#273f65"/>
+    <path d="M57 123q55-50 111 0v59H57z" fill="#d76d65"/><circle cx="112" cy="86" r="27" fill="#bd815a"/><path d="M84 80q8-44 43-28l17 25z" fill="#332f49"/>
+    <path d="M-19 134q61-26 113 1l-12 42q-54-25-105 0z" fill="#fff4dc"/><path d="M33 136v38" stroke="#d6bd8e" stroke-width="3"/>
+    <path d="M-6 125 19 143m75-18-26 18" stroke="#a96e4d" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <!-- Coconut palms -->
+  <g fill="#34745c" stroke="#34745c" stroke-width="12" stroke-linecap="round">
+    <path d="M1350 444q-5-162 24-276" fill="none"/><path d="M1370 174q-67-68-111-23 53-5 101 42-85-41-107 5 67-24 115 2-39 2-64 51 54-33 78-66 28 49 73 53-23-48-69-69 72 20 91-17-68 4-98-14 54-19 58-61-47 19-67 57-2-72-46-94 22 66 10 114z" stroke="none"/>
+    <path d="M1290 484q-4-100-51-173" fill="none"/><path d="M1231 317q-52-44-89-7 44-7 83 28-70-29-88 10 53-20 92 3-34 4-51 42 42-28 61-55 23 39 59 41-19-38-56-55 57 15 71-16-55 5-78-9 42-17 44-50-36 17-51 48-3-56-39-72 19 51 9 92z" stroke="none"/>
+  </g>
+  <g fill="#f7e7b9" opacity=".7"><circle cx="702" cy="95" r="5"/><circle cx="745" cy="139" r="4"/><circle cx="668" cy="180" r="3"/><circle cx="947" cy="108" r="5"/></g>
+</svg>

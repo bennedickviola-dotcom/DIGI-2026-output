@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#283862"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./brightpath-icon.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="./icons/brightpath-192.png"><meta name="apple-mobile-web-app-title" content="BrightPath"><meta name="description" content="BrightPath classroom assessment app">
+  <title>BrightPath — Assessment Studio</title><link rel="stylesheet" href="offline.css">
+</head>
+<body><div id="app"></div><dialog id="modal" class="modal"></dialog><div id="toast" class="toast" role="status" aria-live="polite"></div><script>window.addEventListener('error',function(e){var root=document.getElementById('app');if(root)root.innerHTML='<main style="max-width:600px;margin:12vh auto;padding:24px;font:14px Arial;color:#243252"><h1>BrightPath could not start</h1><p>Please check that <b>offline.js</b> and <b>offline.css</b> are beside index.html.</p><small>'+String(e.message||'Script load error').replace(/[&<>]/g,'')+' at '+e.lineno+':'+e.colno+'</small></main>'})</script><script src="offline.js"></script><script>if("serviceWorker" in navigator && location.protocol !== "file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}</script></body>
+</html>
+
